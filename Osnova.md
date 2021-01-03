@@ -1,6 +1,6 @@
-# Osnova
-
 ## Instalace WSL 2
+* Odkaz na oficiální dokumentaci
+* Vlastní screenshoty
 
 ## Základní orientace
 * CLI
@@ -9,9 +9,71 @@
 * `pwd`, `ls`
 * parametry příkazů
 * Absolutní a relativní cesta
-* `cd`
+* `cd <adresář>`, `cd`, `cd -`
 
 ## Operace se soubory a adresáři
-* `mkdir`, `touch`
-* `rmdir`, `rm`, `rm -r`
+* `touch`, `mkdir`, `mkdir -p`
+* `rm`, `rmdir`, `rm -r`
 * `cp`, `cp -r`, `mv`, `tree`
+
+### Cvičení
+* Tvorba adresářové struktury dle specifikace
+
+## Manuálové stránky
+* `man`, `man -K <hledaný výraz>`
+* Ovládání manuálových stránek: `q`, `/`, `n`
+
+### Cvičení
+* Vyhledávání informací
+
+***
+**Obědová pauza**
+***
+
+## Prohlížení textových souborů
+* `wget` - stažení pracovních dat
+* `cat`
+* `less` + navigace: `/`, `n`, `q`
+* `grep`
+
+### Cvičení
+
+## Absolutní minimum editoru vim
+* `vim <soubor>`
+* `i`, `Esc`, `:q`, `:wq`, `/`, `n`
+* Pro zájemce: `vimtutor`
+* Další TUI aplikace: `mc`, `nano`
+
+### Cvičení
+
+## Specifikace cesty pomocí glob
+* `*`, `?`
+* `find -name '*.txt'`
+
+### Cvičení
+
+## Zpracování textu
+* stdin, stdout, `|`, `<`, `>`, `>>`
+* `head`, `tail`
+* `sort | uniq -c`
+* `wc`, `wc -l`
+* `cut` - nejzákladnější zpracování csv souborů
+* `tr`, `tr -d`
+
+### Cvičení
+* Zpracování `.bash_history`
+
+## Pokročilejší filtry
+* Vyledání a nahrazení: `sed 's/stary/novy/g`
+* Tisk sloupce: `awk '{print $1}'`
+
+## Bonus
+### Dávkové zpracování v cyklu `for`
+* `for f in *.jpg; do convert $f; done`
+
+### Volitelná kapitola - vlastnictví souborů a oprávnění
+* Výstup `ls -l`: soubory `-` a adresáře `d`
+* `chmod`
+* `chown`
+
+### Rezervní látka - regulární výrazy
