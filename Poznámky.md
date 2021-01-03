@@ -3,3 +3,8 @@
   * Úvod do Linuxu a příkazové řádky (Kamil)
   * Úvod do linuxové příkazové řádky (Martin)
   * ...
+
+# Zdroje
+* https://ryanstutorials.net/linuxtutorial/
+* https://missing.csail.mit.edu/
+* http://swcarpentry.github.io/shell-novice/
