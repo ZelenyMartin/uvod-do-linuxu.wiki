@@ -73,7 +73,7 @@
 * Zpracování `.bash_history`
 
 ## Pokročilejší filtry
-* Vyledání a nahrazení: `sed 's/stary/novy/g`
+* Vyledání a nahrazení: `sed 's/stary/novy/g'`
 * Tisk sloupce: `awk '{print $1}'`
 
 ## Bonus
