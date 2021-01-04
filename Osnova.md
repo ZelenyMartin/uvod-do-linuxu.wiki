@@ -6,7 +6,7 @@
   * Používání Linuxu: virtualizace, dual-boot, cloud
   * Seznam distribucí (Debian-based, RPM-based...)
   * Ukázka screenshotů grafických prostředí: Gnome 3, KDE Plasma 5, Xfce, Mate, Cinnamon, LXDE, LXQt
-  * Multiplatformní open source aplikace: Firefox, Thunderbird, VLC...
+  * Multiplatformní open source aplikace: Firefox, Thunderbird, VLC, Gimp, Audacity...
   * Myšlenka open souce (forky vs. roztříštěnost), github
 
 ## Základní orientace
