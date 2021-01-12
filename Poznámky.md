@@ -7,13 +7,26 @@
 
 # Instalace
 * Návod: https://docs.microsoft.com/en-us/windows/wsl/install-win10
-  * Ubuntu - cca 440 MB
+  * Ubuntu - dost velký balík ke stažení
     * Zvládne to wifi v Czechitas?
     * Na testovacím počítači dlouhá instalace bez odezvy
-  * Debian - 70 MB
+  * Debian - výrazně menší
     * Instalace rychlá
   * Chybová hláška při spuštění: **Installation failed with error 0x80070003 or error 0x80370102**
     * Please make sure that virtualization is enabled inside of your computer's BIOS. --> **Zapnout virtualizaci v BIOSu!**
+  * Velikosti WSL distribucí:
+
+| Velikost | WSL distribuce |
+| - | - |
+|  74M | wsl-debian-gnulinux |
+| 190M | wsl-kali-linux-new  |
+| 200M | wsl-opensuse-42     |
+| 199M | wsl-sles-12         |
+| 200M | wsl-ubuntu-1604     |
+| 222M | wsl-ubuntu-1804     |
+| 202M | wsl-ubuntu-1804-arm |
+| 433M | wslubuntu2004       |
+| 401M | wslubuntu2004arm    |
 * Koučové s Windows: **Vyzkoušejte si instalaci WSL před workshopem!**
 
 # Zdroje
