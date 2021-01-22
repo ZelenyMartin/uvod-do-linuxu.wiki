@@ -29,7 +29,12 @@
 | 401M | wslubuntu2004arm    |
 * Koučové s Windows: **Vyzkoušejte si instalaci WSL před workshopem!**
 
+# Backup plan - bash v browseru
+* https://repl.it/
+* https://cocalc.com
+
 # Zdroje
 * https://ryanstutorials.net/linuxtutorial/
 * https://missing.csail.mit.edu/
 * http://swcarpentry.github.io/shell-novice/
+* https://linuxjourney.com/
