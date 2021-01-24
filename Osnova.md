@@ -1,20 +1,19 @@
 ## Instalace WSL 2
 * Odkaz na oficiální dokumentaci
-* Vlastní screenshoty instalace WSL2
 
 ## Historie
 * Sálové počítače, Unix, terminály, GNU, Linux
+* Názvosloví: terminál, konzole, příkazová řádka, shell
 * Nasazení Linuxu: servery, chytrá zařízení, Android, vestavěná zařízení, RaspberryPi
 * Používání Linuxu: virtualizace, dual-boot, cloud
 * Distribuce: Debian-based, RPM-based...
 * Multiplatformní open source aplikace: Firefox, Thunderbird, VLC, Gimp, Audacity...
 * Grafická prostředí: Gnome 3, KDE Plasma 5, Xfce, Mate, Cinnamon, LXDE, LXQt...
-* Myšlenka open souce (forky vs. roztříštěnost), github
+* Výhody příkazové řádky
 
 ## Základní orientace
-* CLI
 * prompt
-* speciální klávesy
+* speciální klávesy: Enter, Tab, šipka nahoru
 * `pwd`, `ls`
 * parametry příkazů
 * Absolutní a relativní cesta
@@ -31,6 +30,7 @@
 ## Manuálové stránky
 * `man`, `man -K <hledaný výraz>`
 * Ovládání manuálových stránek: `q`, `/`, `n`
+* `-h`/`--help` parametr příkazů
 
 ### Cvičení
 * Vyhledávání informací
@@ -84,5 +84,3 @@
 * Výstup `ls -l`: soubory `-` a adresáře `d`
 * `chmod`
 * `chown`
-
-### Rezervní látka - regulární výrazy
