@@ -1,11 +1,12 @@
-# Změny
+## Změny
 * Jiný název než _Úvod do Linuxu_? Zdůraznit, že se jedná příkazovou řádku?
   * nechat _Úvod do Linuxu_
   * _Úvod do Linuxu a příkazové řádky_ (Kamil)
   * _Úvod do linuxové příkazové řádky_ (Martin)
   * další možnosti?
 
-# Instalace
+
+## Instalace
 * Návod: https://docs.microsoft.com/en-us/windows/wsl/install-win10
   * Ubuntu - dost velký balík ke stažení
     * Zvládne to wifi v Czechitas?
@@ -29,11 +30,18 @@
 | 401M | wslubuntu2004arm    |
 * Koučové s Windows: **Vyzkoušejte si instalaci WSL před workshopem!**
 
-# Backup plan - bash v browseru
+
+## Ovládání terminálu
+* Klávesové zkratky - tahák
+* Kopírování a vkládání textu do terminálu
+
+
+## Backup plan - bash v browseru
 * https://repl.it/
 * https://cocalc.com
 
-# Zdroje
+
+## Zdroje
 * https://ryanstutorials.net/linuxtutorial/
 * https://missing.csail.mit.edu/
 * http://swcarpentry.github.io/shell-novice/
