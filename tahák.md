@@ -19,7 +19,7 @@ CTRL+E | Move the cursor to end of line
 CTRL+F | Moves the cursor forward one character
 CTRL+H | Erase one character. Similar to pressing backspace.
 CTRL+J | Enter
-CTRL+P | Paste previous line(s)
-CTRL+V | Take the next character literally
+CTRL+P | Paste previous line(s) - stejné jako šipka nahoru
+CTRL+V | Take the next character literally - pokud z nějakého důvodu chcete do terminálu vložit znak tabulátoru nebo znak nového řádku
 CTRT+Y | Past back deleted line part of line (by CTRL+U or CTRL+K)
 CTRL+Z | Cancels current operation, moves back a directory or takes the current operation and moves it to the background. See bg command for additional information about background
