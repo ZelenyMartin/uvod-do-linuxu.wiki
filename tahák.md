@@ -10,7 +10,7 @@ CTRL+T | Transpose two characters
 CTRL+D | Logs out of the current session
 CTRL+L | Clear screen
 CTRL+R | Browse shell history
-CTRL+S | Stops all output on screen (XOFF) - **Toto můžete stisknout omylem a terminál přestane reagotovat - spraví to CTRL+Q**
+CTRL+S | Stops all output on screen (XOFF) - **Toto můžete stisknout omylem a terminál přestane reagovat - spraví to CTRL+Q**
 CTRL+Q | Turns all output stopped on screen back on (XON)
 ||**Zbytek:**|
 CTRL+A | Moves the cursor to start of line
