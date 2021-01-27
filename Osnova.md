@@ -16,6 +16,7 @@
 * speciální klávesy: Enter, Tab, šipka nahoru
 * `pwd`, `ls`
 * parametry příkazů
+* Výstup `ls -l`: soubory `-` a adresáře `d`
 * Absolutní a relativní cesta
 * `cd <adresář>`, `cd`, `cd -`
 
@@ -43,25 +44,18 @@
 **Obědová pauza**
 ***
 
-## Prohlížení textových souborů
-* `wget` - stažení pracovních dat
-* `cat`
-* `less` + navigace: `/`, `n`, `q`
-* `grep`
-
-### Cvičení
-
-## Absolutní minimum editoru vim
-* `vim <soubor>`
-* `i`, `Esc`, `:q`, `:wq`, `/`, `n`
-* Pro zájemce: `vimtutor`
-* Další TUI aplikace: `mc`, `nano`
-
-### Cvičení
-
 ## Specifikace cesty pomocí glob
 * `*`, `?`
 * `find -name '*.txt'`
+
+### Cvičení
+
+## Prohlížení textových souborů
+* `wget` - stažení pracovních dat
+* `zip`/`unzip`, `tar`
+* `cat`
+* `less` + navigace: `/`, `n`, `q`
+* `grep`
 
 ### Cvičení
 
@@ -70,14 +64,23 @@
 * `head`, `tail`
 * `sort | uniq -c`
 * `wc`, `wc -l`
-* `cut` - nejzákladnější zpracování csv souborů
+* `cut` nejzákladnější zpracování csv souborů
 * `tr`, `tr -d`
 
 ### Cvičení
 * Zpracování `.bash_history`
 
+## Absolutní minimum editoru vim
+* `vim <soubor>`
+* `i`, `Esc`, `:q`, `:wq`, `/`, `n`
+* Pro zájemce: `vimtutor`
+* (Další TUI aplikace: `mc`, `nano`)
+* (apt/dnf: instalace balíčků)
+
+### Cvičení
+
 ## Pokročilejší filtry
-* Vyledání a nahrazení: `sed 's/stary/novy/g'`
+* Vyhledání a nahrazení: `sed 's/stary/novy/g'`
 * Tisk sloupce: `awk '{print $1}'`
 
 ## Bonus
@@ -85,6 +88,5 @@
 * `for f in *.jpg; do convert $f; done`
 
 ### Volitelná kapitola - vlastnictví souborů a oprávnění
-* Výstup `ls -l`: soubory `-` a adresáře `d`
 * `chmod`
 * `chown`
