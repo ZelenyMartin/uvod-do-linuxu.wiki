@@ -61,7 +61,7 @@
 
 ## Zpracování textu
 * stdin, stdout, `|`, `<`, `>`, `>>`
-* `head`, `tail`
+* `head`, `tail` (`ls -l |` ...)
 * `sort | uniq -c`
 * `wc`, `wc -l`
 * `cut` nejzákladnější zpracování csv souborů
