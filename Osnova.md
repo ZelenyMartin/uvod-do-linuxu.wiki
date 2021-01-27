@@ -23,6 +23,7 @@
 * `touch`, `mkdir`, `mkdir -p`
 * `rm`, `rmdir`, `rm -r`
 * `cp`, `cp -r`, `mv`, `tree`
+* Tahák klávesových zkratek
 
 ### Cvičení
 * Tvorba adresářové struktury dle specifikace
