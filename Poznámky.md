@@ -35,6 +35,10 @@
 * Klávesové zkratky - tahák
 * Kopírování a vkládání textu do terminálu
 
+## Nezařazená látka
+* _Command substitution_: `$(` `)`
+  * Vytvořte soubor s aktualním datem ve formátu _YYYY-MM-DD_
+
 
 ## Backup plan - bash v browseru
 * https://repl.it/
