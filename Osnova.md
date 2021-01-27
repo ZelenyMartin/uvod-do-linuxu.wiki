@@ -53,6 +53,7 @@
 ## Prohlížení textových souborů
 * `wget` - stažení pracovních dat
 * `zip`/`unzip`, `tar`
+* `du -sh` (`df`)
 * `cat`
 * `less` + navigace: `/`, `n`, `q`
 * `grep`
