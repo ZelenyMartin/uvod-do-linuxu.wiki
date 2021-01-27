@@ -31,6 +31,9 @@
 * `man`, `man -K <hledaný výraz>`
 * Ovládání manuálových stránek: `q`, `/`, `n`
 * `-h`/`--help` parametr příkazů
+* Syntaxe příkazů:
+  * `[OPTION]` volitelný parametr je uveden v hranatých závorkách `[` a `]`
+  * `[OPTION]...` akceptování více parametrů pomocí třech teček `...`
 
 ### Cvičení
 * Vyhledávání informací
