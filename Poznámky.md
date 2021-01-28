@@ -39,6 +39,7 @@
 ## Nezařazená látka
 * _Command substitution_: `$(` `)`
   * Vytvořte soubor s aktualním datem ve formátu _YYYY-MM-DD_
+* symlinky `ln -s`
 
 
 ## Backup plan - bash v browseru
