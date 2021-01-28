@@ -34,6 +34,7 @@
 ## Ovládání terminálu
 * Klávesové zkratky - tahák
 * Kopírování a vkládání textu do terminálu
+* Linux rozlišuje na rozdíl od Windows velká a malá písmena
 
 ## Nezařazená látka
 * _Command substitution_: `$(` `)`
