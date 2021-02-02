@@ -1,7 +1,7 @@
-## Instalace WSL 2
+## [Instalace WSL](https://github.com/ZelenyMartin/Uvod-do-Linuxu/blob/master/instalace/instalace-wsl/lesson.md)
 * Odkaz na oficiální dokumentaci
 
-## Historie
+## [Historie](https://github.com/ZelenyMartin/Uvod-do-Linuxu/blob/master/instalace/historie/lesson.md)
 * Sálové počítače, Unix, terminály, GNU, Linux
 * Názvosloví: terminál, konzole, příkazová řádka, shell
 * Nasazení Linuxu: servery, chytrá zařízení, Android, vestavěná zařízení, RaspberryPi
@@ -11,7 +11,7 @@
 * Grafická prostředí: Gnome 3, KDE Plasma 5, Xfce, Mate, Cinnamon, LXDE, LXQt...
 * Výhody příkazové řádky
 
-## Základní orientace
+## [Základní orientace v příkazové řádce](https://github.com/ZelenyMartin/Uvod-do-Linuxu/blob/master/prikazova-radka/zakladni-orientace-v-prikazove-radce/lesson.md)
 * prompt
 * speciální klávesy: Enter, Tab, šipka nahoru
 * `pwd`, `ls`
@@ -20,7 +20,7 @@
 * Absolutní a relativní cesta
 * `cd <adresář>`, `cd`, `cd -`
 
-## Operace se soubory a adresáři
+## [Operace se soubory a adresáři](https://github.com/ZelenyMartin/Uvod-do-Linuxu/blob/master/prikazova-radka/operace-se-soubory-a-adresari/lesson.md)
 * `touch`, `mkdir`, `mkdir -p`
 * `rm`, `rmdir`, `rm -r`
 * `cp`, `cp -r`, `mv`, `tree`
