@@ -40,6 +40,7 @@
 * _Command substitution_: `$(` `)`
   * Vytvořte soubor s aktualním datem ve formátu _YYYY-MM-DD_
 * symlinky `ln -s`
+* exit code programů
 
 
 ## Backup plan - bash v browseru
