@@ -44,7 +44,7 @@
 **Obědová pauza**
 ***
 
-## Specifikace cesty pomocí glob
+## [Specifikace cesty](https://github.com/ZelenyMartin/uvod-do-linuxu/blob/master/prikazova-radka/specifikace-cesty/lesson.md)
 * `*`, `?`
 * `find -name '*.txt'`
 
