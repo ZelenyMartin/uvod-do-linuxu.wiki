@@ -48,23 +48,26 @@
 * `*`, `?`
 * `find -name '*.txt'`
 
+(Doinstalovat)
+* `wget`
+* `unzip`
+
 ### Cvičení
 
-## Prohlížení textových souborů
-* `wget` - stažení pracovních dat
-* `zip`/`unzip`, `tar`
-* `du -sh` (`df`)
+## [Prohlížení textových souborů](https://github.com/ZelenyMartin/uvod-do-linuxu/blob/master/prikazova-radka/prohlizeni-textovych-souboru/lesson.md)
 * `cat`
+* Přesměrování `>`
+* `head`, `tail` (`-n NUM`)
 * `less` + navigace: `/`, `n`, `q`
+
+* `wc`, `wc -l`
 * `grep`
 
 ### Cvičení
 
 ## Zpracování textu
 * stdin, stdout, `|`, `<`, `>`, `>>`
-* `head`, `tail` (`ls -l |` ...)
 * `sort | uniq -c`
-* `wc`, `wc -l`
 * `cut` nejzákladnější zpracování csv souborů
 * `tr`, `tr -d`
 
@@ -91,3 +94,6 @@
 ### Volitelná kapitola - vlastnictví souborů a oprávnění
 * `chmod`
 * `chown`
+
+### Další užitečné věci
+* `du -sh` (`df`)
