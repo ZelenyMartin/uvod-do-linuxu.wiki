@@ -59,7 +59,6 @@
 * Přesměrování `>`
 * `head`, `tail` (`-n NUM`)
 * `less` + navigace: `/`, `n`, `q`
-
 * `wc`, `wc -l`
 * `grep`
 
@@ -70,6 +69,8 @@
 * `sort | uniq -c`
 * `cut` nejzákladnější zpracování csv souborů
 * `tr`, `tr -d`
+* Vyhledání a nahrazení: `sed 's/stary/novy/g'`
+* Tisk sloupce: `awk '{print $1}'`
 
 ### Cvičení
 * Zpracování `.bash_history`
@@ -80,12 +81,6 @@
 * Pro zájemce: `vimtutor`
 * (Další TUI aplikace: `mc`, `nano`)
 * (apt/dnf: instalace balíčků)
-
-### Cvičení
-
-## Pokročilejší filtry
-* Vyhledání a nahrazení: `sed 's/stary/novy/g'`
-* Tisk sloupce: `awk '{print $1}'`
 
 ## Bonus
 ### Dávkové zpracování v cyklu `for`
