@@ -56,16 +56,16 @@
 
 ## [Prohlížení textových souborů](https://github.com/ZelenyMartin/uvod-do-linuxu/blob/master/prikazova-radka/prohlizeni-textovych-souboru/lesson.md)
 * `cat`
-* Přesměrování `>`
+* Přesměrování `>`, `>>`
 * `head`, `tail` (`-n NUM`)
 * `less` + navigace: `/`, `n`, `q`
 * `wc`, `wc -l`
 * `grep`
+* stdin, stdout, `|`
 
 ### Cvičení
 
 ## Zpracování textu
-* stdin, stdout, `|`, `<`, `>`, `>>`
 * `sort | uniq -c`
 * `cut` nejzákladnější zpracování csv souborů
 * `tr`, `tr -d`
