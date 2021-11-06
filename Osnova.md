@@ -65,11 +65,11 @@
 
 ### Cvičení
 
-## Zpracování textu
+## [Zpracování textu](https://github.com/ZelenyMartin/uvod-do-linuxu/blob/master/prikazova-radka/zpracovani-textu/lesson.md)
 * `sort | uniq -c`
-* `cut` nejzákladnější zpracování csv souborů
 * `tr`, `tr -d`
 * Vyhledání a nahrazení: `sed 's/stary/novy/g'`
+* `cut` nejzákladnější zpracování csv souborů
 * Tisk sloupce: `awk '{print $1}'`
 
 ### Cvičení
