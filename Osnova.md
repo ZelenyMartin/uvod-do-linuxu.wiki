@@ -75,7 +75,7 @@
 ### Cvičení
 * Zpracování `.bash_history`
 
-## Absolutní minimum editoru vim
+## [Absolutní minimum editoru vim](https://github.com/ZelenyMartin/uvod-do-linuxu/blob/master/prikazova-radka/absolutni-minimum-editoru-vim/lesson.md)
 * `vim <soubor>`
 * `i`, `Esc`, `:q`, `:wq`, `/`, `n`
 * Pro zájemce: `vimtutor`
